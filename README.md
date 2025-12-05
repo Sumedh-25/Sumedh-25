@@ -17,7 +17,7 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,springboot,androidstudio,git,kubernetes,docker,aws,mysql,postgres,html,css,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,python,spring,androidstudio,git,kubernetes,docker,aws,mysql,postgres,html,css,vscode" />
 </p>
 
 
