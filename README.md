@@ -17,7 +17,7 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,androidstudio,git,kubernetes,docker,aws,mysql,postgres,html,css,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,python,springboot,androidstudio,git,kubernetes,docker,aws,mysql,postgres,html,css,vscode" />
 </p>
 
 
@@ -26,6 +26,11 @@
 <a href="mailto:gadpaylesumedh@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/sumedh-gadpayle-611975269/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
 <a href="https://github.com/Sumedh-25"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github"></a>
+<a href="https://instagram.com/_______sumedh_______">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+
 </p>
 
 🌟 Thank you for visiting my profile!
